@@ -1,0 +1,1 @@
+numpy, pandas, scikit-learn, matplotlib, seaborn, scipy, ucimlrepo, kagglehub, nltk, torch, torchvision, Pillow, jupyter

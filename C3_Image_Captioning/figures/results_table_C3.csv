@@ -1,0 +1,7 @@
+model,decoding,BLEU-1,BLEU-2,BLEU-3,BLEU-4,distinct_words,distinct_captions,mean_length,decode_time_s
+Model 1: ResNet-50 + LSTM,greedy,0.545,0.371,0.241,0.155,231,652,11.003,8.222
+Model 1: ResNet-50 + LSTM,beam k=3,0.594,0.412,0.278,0.189,219,618,9.816,11.658
+Model 1: ResNet-50 + LSTM,beam k=5,0.599,0.418,0.282,0.19,210,602,9.401,12.302
+Model 2: EfficientNet-B0 + LSTM,greedy,0.567,0.394,0.262,0.175,221,745,10.83,7.641
+Model 2: EfficientNet-B0 + LSTM,beam k=3,0.616,0.436,0.299,0.201,216,667,9.587,11.532
+Model 2: EfficientNet-B0 + LSTM,beam k=5,0.609,0.43,0.294,0.197,209,633,9.125,11.989

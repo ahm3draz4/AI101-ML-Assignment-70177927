@@ -1,0 +1,11 @@
+features,model,cv_rmse_mean,cv_rmse_std,test_MAE,test_RMSE,test_R2
+base (8 features),Linear Regression,10.627,0.477,7.746,9.796,0.628
+base (8 features),Poly + Ridge,6.18,0.51,5.004,7.099,0.804
+base (8 features),Random Forest,5.287,0.399,3.792,5.528,0.881
+base (8 features),Gradient Boosting,4.772,0.397,2.975,4.436,0.924
+base (8 features),MLP,5.272,0.487,3.829,5.538,0.881
+engineered (10 features),Linear Regression,7.06,0.527,5.295,6.562,0.833
+engineered (10 features),Poly + Ridge,4.858,0.455,4.079,5.702,0.874
+engineered (10 features),Random Forest,5.285,0.33,3.699,5.382,0.888
+engineered (10 features),Gradient Boosting,4.764,0.392,2.805,4.183,0.932
+engineered (10 features),MLP,4.713,0.625,3.763,5.298,0.891

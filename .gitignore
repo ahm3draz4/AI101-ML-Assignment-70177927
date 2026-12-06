@@ -1,0 +1,6 @@
+data/
+*.npy
+*.pt
+*.pkl
+*.h5
+venv/
